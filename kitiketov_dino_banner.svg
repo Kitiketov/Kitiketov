@@ -37,7 +37,6 @@
       .line1 { animation: lineGrow1 2.4s ease-in-out infinite; transform-origin: 0 0; }
       .line2 { animation: lineGrow2 2.4s ease-in-out infinite; transform-origin: 0 0; }
       .line3 { animation: lineGrow3 2.4s ease-in-out infinite; transform-origin: 0 0; }
-      .spark { animation: blink 1.2s steps(1,end) infinite; }
       .halo { animation: pulse 2.6s ease-in-out infinite; }
       @keyframes blink { 0%, 45% { opacity: 1; } 46%, 100% { opacity: 0; } }
       @keyframes typeLeft { from { transform: rotate(-5deg) translateY(0px); } to { transform: rotate(8deg) translateY(2px); } }
@@ -85,8 +84,6 @@
     <path d="M132 143 Q120 155 115 173" stroke="#16a34a" stroke-width="12" stroke-linecap="round"/>
     <path d="M210 225 L205 256" stroke="#15803d" stroke-width="12" stroke-linecap="round"/>
     <path d="M163 225 L155 256" stroke="#15803d" stroke-width="12" stroke-linecap="round"/>
-    <path d="M204 254 L224 254" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
-    <path d="M150 254 L170 254" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
 
     <g class="armL">
       <path d="M210 184 Q228 190 245 197" stroke="#16a34a" stroke-width="11" stroke-linecap="round" fill="none"/>
@@ -97,9 +94,6 @@
       <circle cx="277" cy="201" r="6" fill="#22c55e"/>
     </g>
 
-    <g class="spark" opacity="0.85">
-      <path d="M305 92 L310 101 L320 103 L312 110 L314 120 L305 115 L296 120 L298 110 L290 103 L300 101Z" fill="#f8fafc"/>
-    </g>
   </g>
 
   <g transform="translate(555 72)">
