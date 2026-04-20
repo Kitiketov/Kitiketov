@@ -1,0 +1,165 @@
+<svg width="1280" height="580" viewBox="0 0 1280 580" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Kitiketov profile banner</title>
+  <desc id="desc">Animated dinosaur typing code next to the name Kitiketov and tech stack.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .title { font: 700 48px 'Segoe UI', Inter, Arial, sans-serif; fill: #f8fafc; letter-spacing: 0.5px; }
+      .subtitle { font: 500 20px 'Segoe UI', Inter, Arial, sans-serif; fill: #93c5fd; }
+      .stack { font: 500 20px 'Segoe UI', Inter, Arial, sans-serif; fill: #cbd5e1; }
+      .chip { font: 600 14px 'Segoe UI', Inter, Arial, sans-serif; fill: #e2e8f0; }
+      .code { font: 600 14px 'Consolas', 'SFMono-Regular', Menlo, monospace; fill: #86efac; }
+      .code2 { font: 600 14px 'Consolas', 'SFMono-Regular', Menlo, monospace; fill: #93c5fd; }
+      .cursor { animation: blink 1s steps(1,end) infinite; }
+      .armL { animation: typeLeft 0.5s ease-in-out infinite alternate; transform-origin: 242px 195px; }
+      .armR { animation: typeRight 0.45s ease-in-out infinite alternate; transform-origin: 278px 199px; }
+      .tail { animation: wag 1.3s ease-in-out infinite alternate; transform-origin: 126px 210px; }
+      .floaty { animation: floaty 3.2s ease-in-out infinite; }
+      .line1 { animation: lineGrow1 2.4s ease-in-out infinite; transform-origin: 0 0; }
+      .line2 { animation: lineGrow2 2.4s ease-in-out infinite; transform-origin: 0 0; }
+      .line3 { animation: lineGrow3 2.4s ease-in-out infinite; transform-origin: 0 0; }
+      .spark { animation: blink 1.2s steps(1,end) infinite; }
+      .halo { animation: pulse 2.6s ease-in-out infinite; }
+      @keyframes blink { 0%, 45% { opacity: 1; } 46%, 100% { opacity: 0; } }
+      @keyframes typeLeft { from { transform: rotate(-5deg) translateY(0px); } to { transform: rotate(8deg) translateY(2px); } }
+      @keyframes typeRight { from { transform: rotate(7deg) translateY(2px); } to { transform: rotate(-6deg) translateY(0px); } }
+      @keyframes wag { from { transform: rotate(-7deg); } to { transform: rotate(6deg); } }
+      @keyframes floaty { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes pulse { 0%,100% { opacity: 0.16; transform: scale(1); } 50% { opacity: 0.26; transform: scale(1.05); } }
+      @keyframes lineGrow1 { 0%,15% { opacity: 0.2; transform: scaleX(0.35); } 25%,100% { opacity: 1; transform: scaleX(1); } }
+      @keyframes lineGrow2 { 0%,35% { opacity: 0.2; transform: scaleX(0.15); } 45%,100% { opacity: 1; transform: scaleX(1); } }
+      @keyframes lineGrow3 { 0%,55% { opacity: 0.2; transform: scaleX(0.1); } 65%,100% { opacity: 1; transform: scaleX(1); } }
+    </style>
+  </defs>
+
+  <rect width="1280" height="580" rx="28" fill="url(#bg)"/>
+  <circle class="halo" cx="1000" cy="118" r="78" fill="#38bdf8" opacity="0.18" filter="url(#glow)"/>
+  <circle class="halo" cx="220" cy="100" r="94" fill="#22c55e" opacity="0.14" filter="url(#glow)"/>
+
+  <g class="floaty" transform="translate(0 42)">
+    <rect x="46" y="44" width="450" height="252" rx="26" fill="url(#panel)" stroke="#334155"/>
+    <rect x="78" y="242" width="340" height="16" rx="8" fill="#0b1220"/>
+    <rect x="220" y="100" width="156" height="96" rx="10" fill="#d1d5db"/>
+    <rect x="230" y="110" width="136" height="76" rx="8" fill="url(#screen)" stroke="#334155"/>
+    <rect x="260" y="196" width="74" height="9" rx="4.5" fill="#9ca3af"/>
+    <rect x="248" y="205" width="100" height="12" rx="6" fill="#6b7280"/>
+
+    <g transform="translate(242 124)">
+      <rect class="line1" x="0" y="0" width="78" height="7" rx="3.5" fill="#60a5fa"/>
+      <rect class="line2" x="0" y="16" width="96" height="7" rx="3.5" fill="#4ade80"/>
+      <rect class="line3" x="0" y="32" width="60" height="7" rx="3.5" fill="#facc15"/>
+      <rect class="cursor" x="102" y="16" width="7" height="7" rx="2" fill="#e2e8f0"/>
+    </g>
+
+    <g class="tail">
+      <path d="M145 210 C108 188, 94 180, 76 165 C65 156, 58 160, 58 170 C58 184, 74 194, 96 201 C108 205, 126 210, 145 210Z" fill="#22c55e"/>
+      <circle cx="61" cy="167" r="4" fill="#16a34a"/>
+    </g>
+
+    <ellipse cx="177" cy="196" rx="58" ry="47" fill="#22c55e"/>
+    <ellipse cx="186" cy="189" rx="40" ry="32" fill="#4ade80" opacity="0.45"/>
+    <circle cx="167" cy="136" r="36" fill="#22c55e"/>
+    <circle cx="180" cy="125" r="14" fill="#22c55e"/>
+    <circle cx="175" cy="131" r="5.8" fill="#0f172a"/>
+    <circle cx="176.5" cy="129" r="1.6" fill="#f8fafc"/>
+    <path d="M154 146 Q164 154 177 148" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M132 143 Q120 155 115 173" stroke="#16a34a" stroke-width="12" stroke-linecap="round"/>
+    <path d="M210 225 L205 256" stroke="#15803d" stroke-width="12" stroke-linecap="round"/>
+    <path d="M163 225 L155 256" stroke="#15803d" stroke-width="12" stroke-linecap="round"/>
+    <path d="M204 254 L224 254" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M150 254 L170 254" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
+
+    <g class="armL">
+      <path d="M210 184 Q228 190 245 197" stroke="#16a34a" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <circle cx="247" cy="198" r="6" fill="#22c55e"/>
+    </g>
+    <g class="armR">
+      <path d="M208 196 Q234 197 275 201" stroke="#16a34a" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <circle cx="277" cy="201" r="6" fill="#22c55e"/>
+    </g>
+
+    <g class="spark" opacity="0.85">
+      <path d="M305 92 L310 101 L320 103 L312 110 L314 120 L305 115 L296 120 L298 110 L290 103 L300 101Z" fill="#f8fafc"/>
+    </g>
+  </g>
+
+  <g transform="translate(555 72)">
+    <text x="0" y="0" class="subtitle">Hi, I'm</text>
+    <text x="0" y="62" class="title">Kitiketov</text>
+    <text x="0" y="104" class="stack">Team Lead • Backend Developer</text>
+
+    <g transform="translate(0 140)">
+      <rect x="0" y="0" width="132" height="36" rx="18" fill="#172554" stroke="#2563eb" stroke-width="2"/>
+      <text x="38" y="23" class="chip">C# / .NET</text>
+
+      <rect x="148" y="0" width="178" height="36" rx="18" fill="#052e16" stroke="#22c55e" stroke-width="2"/>
+      <text x="184" y="23" class="chip">ASP.NET Core</text>
+
+      <rect x="342" y="0" width="122" height="36" rx="18" fill="#172554" stroke="#38bdf8" stroke-width="2"/>
+      <text x="377" y="23" class="chip">Python</text>
+
+      <rect x="480" y="0" width="126" height="36" rx="18" fill="#0f172a" stroke="#a855f7" stroke-width="2"/>
+      <text x="516" y="23" class="chip">FastAPI</text>
+    </g>
+
+    <g transform="translate(0 188)">
+      <rect x="0" y="0" width="146" height="36" rx="18" fill="#111827" stroke="#f59e0b" stroke-width="2"/>
+      <text x="31" y="23" class="chip">PostgreSQL</text>
+
+      <rect x="162" y="0" width="112" height="36" rx="18" fill="#172554" stroke="#60a5fa" stroke-width="2"/>
+      <text x="195" y="23" class="chip">EF Core</text>
+
+      <rect x="290" y="0" width="120" height="36" rx="18" fill="#1f2937" stroke="#f472b6" stroke-width="2"/>
+      <text x="323" y="23" class="chip">Swagger</text>
+
+      <rect x="426" y="0" width="118" height="36" rx="18" fill="#082f49" stroke="#22d3ee" stroke-width="2"/>
+      <text x="456" y="23" class="chip">MediatR</text>
+    </g>
+
+    <g transform="translate(0 236)">
+      <rect x="0" y="0" width="166" height="36" rx="18" fill="#052e16" stroke="#4ade80" stroke-width="2"/>
+      <text x="22" y="23" class="chip">OpenTelemetry</text>
+
+      <rect x="182" y="0" width="142" height="36" rx="18" fill="#172554" stroke="#3b82f6" stroke-width="2"/>
+      <text x="216" y="23" class="chip">Prometheus</text>
+
+      <rect x="340" y="0" width="118" height="36" rx="18" fill="#111827" stroke="#f97316" stroke-width="2"/>
+      <text x="374" y="23" class="chip">Grafana</text>
+
+      <rect x="474" y="0" width="108" height="36" rx="18" fill="#1e1b4b" stroke="#a78bfa" stroke-width="2"/>
+      <text x="509" y="23" class="chip">PyQt5</text>
+    </g>
+
+    <g transform="translate(0 284)">
+      <rect x="0" y="0" width="120" height="36" rx="18" fill="#172554" stroke="#60a5fa" stroke-width="2"/>
+      <text x="35" y="23" class="chip">Docker</text>
+    </g>
+
+    <g transform="translate(0 348)">
+      <text x="0" y="0" class="code2">const profile = {</text>
+      <text x="20" y="28" class="code">role: "team lead + backend",</text>
+      <text x="20" y="56" class="code">building: ["products", "bots", "ocr"],</text>
+      <text x="20" y="84" class="code">focus: ["api", "metrics", "system design"]</text>
+      <text x="0" y="112" class="code2">};<tspan class="cursor">_</tspan></text>
+    </g>
+  </g>
+</svg>
